@@ -1,0 +1,26 @@
+{
+  "projects": [
+    {
+      "title": "devtrack",
+      "technology": "react js",
+      "status": "Ongoing",
+      "id": "Vxt_XwCrvYo"
+    }
+  ],
+  "skills": [],
+  "jobs": [],
+  "notes": [],
+  "goals": [
+    {
+      "id": "2",
+      "task": "Build DevTrack",
+      "completed": true
+    },
+    {
+      "task": "Gym 9 to 10",
+      "completed": true,
+      "id": "JIfgLOr-Ito"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
